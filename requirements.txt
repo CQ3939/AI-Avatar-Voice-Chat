@@ -1,0 +1,7 @@
+sounddevice>=0.5.1,<1
+websockets>=15,<17
+capture-system-or-process-audio>=1.3.1,<2
+psutil>=6,<9
+pywin32>=306
+python-osc>=1.9,<2
+audioop-lts; python_version >= '3.13'
